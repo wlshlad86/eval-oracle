@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eval-oracle"
+version = "0.1.0"
+description = "Eval-gated autonomy for AI agents, with an audited judge. Pure stdlib."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Richard Woodman" }]
+requires-python = ">=3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/wlshlad86/eval-oracle"
+
+[tool.setuptools.packages.find]
+include = ["eval_oracle*"]
